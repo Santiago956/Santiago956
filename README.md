@@ -1,114 +1,188 @@
+
 # Hi, I'm Pedro Paulo 👋
 
-<img width="3168" height="792" alt="Data Engineer" src="https://github.com/user-attachments/assets/8fdb9e54-649f-44b8-8d87-04684e7bf2d5" />
+<img width="3168" height="792" alt="banner_engenheiro_de_dados" src="https://github.com/user-attachments/assets/96a9c1f4-cf5c-441f-b604-6c421c625ac2" />
 
-Data Engineer focused on building scalable and reliable data solutions.
+**Data Engineer | Cloud Computing | Data Platforms & Automation**
 
-🎓 Systems Analysis and Development @ Universidade Católica de Brasília (Dec/2026)
+I'm a Data Engineer with hands-on experience building, maintaining, and optimizing production data pipelines, cloud-based data platforms, and analytical solutions.
 
-💼 Data Engineer Intern @ IZE Gestão Empresarial
+My work focuses on transforming heterogeneous data sources into reliable, scalable, and business-ready data assets through automation, data modeling, and modern data engineering practices.
 
-🏅 Microsoft Certified: Fabric Data Engineer Associate (DP-700)
+- 💼 Data Engineer Intern @ IZE Gestão Empresarial
+- 🎓 Systems Analysis and Development @ Universidade Católica de Brasília (Expected Dec/2026)
+- 🏅 Microsoft Certified: Fabric Data Engineer Associate
+- ☁️ AWS Certified Cloud & AI Practitioner
+- 🌎 Based in Brasília, Brazil
+- 🗣️ Portuguese (Native) | English (C2 — EF SET)
+- 🚀 Open to local, remote, and international opportunities
 
-I design and develop data pipelines, data warehouses, and cloud-based analytics solutions that transform raw data into trusted business assets.
+## 💼 Professional Experience
 
-Tech interests:
-Python • SQL • Airflow • Databricks • Fabric • AWS • GCP • Data Modeling • ETL/ELT
+### IZE Gestão Empresarial — Data Engineering
+
+- Develop and maintain production data pipelines supporting 150+ business clients.
+- Build and maintain workflows across an Apache Airflow environment with 130+ DAGs.
+- Integrate heterogeneous data sources, including ERP systems, REST/SOAP APIs, relational databases, and web scraping.
+- Implement Medallion Architecture using PostgreSQL and Google Cloud SQL.
+- Develop data validation, transformation, and monitoring workflows supporting 70+ analytical dashboards.
+- Investigate production incidents, optimize pipelines, and improve data reliability.
+- Automate business processes and financial reporting workflows.
+
+### First Decision — Data Engineering
+
+- Worked on enterprise data migration from Oracle to SAP HANA.
+- Developed and maintained ETL workflows using Pentaho Data Integration.
+- Implemented job parameterization, reducing configuration time by approximately 30%.
+- Optimized SQL queries and developed dimensional data models.
+- Created Python automation scripts and technical documentation.
+
+## 🎯 Core Competencies
+
+- Data Engineering & ETL/ELT
+- Workflow Orchestration
+- Cloud Data Platforms
+- Data Warehousing & Lakehouse Architecture
+- Dimensional Data Modeling
+- API Integration & Automation
+- Data Quality & Observability
+- SQL Optimization
+- DataOps & Infrastructure as Code
 
 ## 📂 Featured Projects
 
-### ☁️ OpenWeather End-to-End Data Pipeline
-A production-grade data engineering pipeline that ingests real-time weather data for all 27 Brazilian capitals using the OpenWeather API and processes it through a scalable Medallion Architecture (Bronze, Silver, Gold) on Google Cloud Platform.
-The solution includes automated ingestion, data validation, and transformation workflows designed for reliability and analytical consistency. Orchestrated pipelines ensure efficient and frequent data updates, delivering curated datasets optimized for downstream analytics and BI consumption.
-Focus areas include data quality, scalability, and cost optimization in cloud environments.
+### ☁️ OpenWeather — End-to-End GCP Data Pipeline
 
-Tech stack: Python, Apache Airflow, Google Cloud Platform (BigQuery, Cloud Storage), SQL.
+Automated weather data ingestion and processing pipeline covering all 27 Brazilian state and federal capitals.
 
-### 📊 PeopleOps Dashboard
-An interactive Power BI dashboard analyzing HR data to uncover workforce trends and support strategic decision-making.
-Includes data extraction with MySQL, cleaning and transformation, DAX calculations, and the creation of KPIs for turnover rate, diversity index, average tenure, and employee demographics.
+Implements layered data processing, incremental transformations, workflow orchestration, and analytical data modeling.
 
-Tech stack: Power BI, MySQL
+**Stack:** Python, Apache Airflow, BigQuery, Cloud Storage, dbt, Docker.
 
-### 🏗️ Corporate DataWarehouse
-End-to-end Data Warehousing project built with SQL Server, following the Medallion Architecture.  
-The project covers data ingestion, transformation, and modeling, focusing on data quality, scalability, and analytical readiness.  
-Technologies and concepts include SQL, ETL processes, dimensional modeling, and best practices for analytical data layers. 
+### 🔶 AWS — Cloud-Native Data Engineering
 
-Tech Stack: SQL Server/T-SQL
+Collection of hands-on data engineering implementations covering batch processing, streaming, database migration, serverless computing, and cloud-based analytics.
 
-### 📈 MovieLens Analytics with Metabase
-An interactive BI solution built with Metabase and Google BigQuery to enable self-service analytics and real-time data exploration. The project connects directly to a structured data warehouse, allowing users to create dashboards, run ad hoc queries, and monitor key business metrics without technical dependencies.
-Covers data modeling for analytics, SQL-based query optimization, and the design of intuitive visualizations focused on usability and decision-making. Emphasizes data accessibility, performance, and the democratization of insights across different business areas.
+**Stack:** AWS S3, Glue, Athena, Redshift, DMS, Lambda, Kinesis, Firehose, Step Functions.
 
-Tech stack: Metabase, BigQuery, Cloud Storage, Docker
+### 🏗️ Corporate Data Warehouse
+
+End-to-end data warehouse implementing Medallion Architecture, ETL workflows, data quality checks, and dimensional modeling.
+
+**Stack:** SQL Server, T-SQL, Dimensional Modeling.
+
+### 🔌 DataConduit API
+
+RESTful API project focused on structured data access, schema validation, database integration, and maintainable backend architecture.
+
+**Stack:** Python, FastAPI, Pydantic, SQLAlchemy.
+
+### 🌐 AWS — Highly Available Cloud Architecture
+
+Cloud infrastructure project focused on scalability, availability, security, networking, and monitoring.
+
+**Stack:** VPC, EC2, Auto Scaling, ALB, RDS Multi-AZ, CloudFront, WAF, CloudWatch.
 
 ## 🏅 Certifications
+
+### Professional Certifications
 
 - Microsoft Certified: Fabric Data Engineer Associate (DP-700)
 - Microsoft Certified: Azure Data Fundamentals (DP-900)
 - AWS Certified Cloud Practitioner (CLF-C02)
-- AWS Re/Start
+- AWS Certified AI Practitioner
+- Oracle Data Platform 2025 Foundations Associate
+
+### Additional Credentials & Training
+
+- AWS re/Start — 300 hours
+- AWS Data Lakehouse Demonstrated
+- DeepLearning.AI — Data Engineering Professional Certificate
 - Google Data Analytics Professional Certificate
+- Data Engineering Zoomcamp — DataTalks.Club
 
 ## 🛠️ Tech Stack
 
-### 🐍 Languages & Libraries
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
-![Apache Spark](https://camo.githubusercontent.com/960c116a5cda345e8086c54be7d189c295ea8414f39266aaee7832749d551911/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f4170616368655f537061726b2d4646464646463f7374796c653d666f722d7468652d6261646765266c6f676f3d617061636865737061726b266c6f676f436f6c6f723d23453335413136)
+### Languages & Frameworks
+
+![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Apache Spark](https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white)
 
-### 🗄️ Databases
-![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white)
-![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white)
-![SAP HANA](https://img.shields.io/badge/SAP%20HANA-0FAAFF?style=for-the-badge&logo=sap&logoColor=white)
+### Data Engineering & Orchestration
 
-### ☁️ Cloud & Data Platforms
-![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white)
+![Airflow](https://img.shields.io/badge/Apache_Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white)
+![dbt](https://img.shields.io/badge/dbt-FF694B?style=for-the-badge&logo=dbt&logoColor=white)
+![Pentaho](https://img.shields.io/badge/Pentaho-0055A5?style=for-the-badge)
+![Kestra](https://img.shields.io/badge/Kestra-8405FF?style=for-the-badge)
+![dlt](https://img.shields.io/badge/dlt-FFD43B?style=for-the-badge)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
+
+### Cloud & Data Platforms
+
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge)
 ![BigQuery](https://img.shields.io/badge/BigQuery-669DF6?style=for-the-badge&logo=googlebigquery&logoColor=white)
-![Microsoft Fabric](https://img.shields.io/badge/Microsoft%20Fabric-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)
-![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=Databricks&logoColor=white)
+![Microsoft Fabric](https://img.shields.io/badge/Microsoft_Fabric-0078D4?style=for-the-badge)
+![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white)
 
-### ⚙️ Data Engineering & Orchestration
-![Apache Airflow](https://img.shields.io/badge/Apache%20Airflow-017CEE?style=for-the-badge&logo=Apache%20Airflow&logoColor=white)
-![DBT](https://img.shields.io/badge/dbt-FF694B?style=for-the-badge&logo=dbt&logoColor=white)
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
+### Databases & Storage
 
-### 📊 BI & Analytics
-![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=Tableau&logoColor=white)
-![Microsoft Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge)
+![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge)
+![SAP HANA](https://img.shields.io/badge/SAP_HANA-0FAAFF?style=for-the-badge&logo=sap&logoColor=white)
+![DuckDB](https://img.shields.io/badge/DuckDB-FFF000?style=for-the-badge&logo=duckdb&logoColor=black)
+![Delta Lake](https://img.shields.io/badge/Delta_Lake-00ADD8?style=for-the-badge)
 
-### 🐧 DevOps & OS
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![Terraform](https://img.shields.io/badge/terraform-%235835CC.svg?style=for-the-badge&logo=terraform&logoColor=white)
+### DevOps & Infrastructure
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=for-the-badge&logo=terraform&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Fedora](https://img.shields.io/badge/Fedora-294172?style=for-the-badge&logo=fedora&logoColor=white)
+
+### Analytics & Visualization
+
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge)
+![Metabase](https://img.shields.io/badge/Metabase-509EE3?style=for-the-badge&logo=metabase&logoColor=white)
+![Looker Studio](https://img.shields.io/badge/Looker_Studio-4285F4?style=for-the-badge)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+
+## 📚 Current Interests
+
+- Cloud-native data architectures
+- Modern Lakehouse platforms
+- Distributed data processing
+- Data reliability and observability
+- Data platform engineering
+- Infrastructure automation and DataOps
 
 ## 📈 GitHub Activity
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=Santiago956&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github"/>
+<img height="170em" src="https://github-readme-stats.vercel.app/api?username=Santiago956&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github"/>
 
-<img height="180em" src="https://streak-stats.demolab.com?user=Santiago956&theme=github-dark&hide_border=true"/>
+<img height="170em" src="https://streak-stats.demolab.com?user=Santiago956&theme=github-dark&hide_border=true"/>
 
 </div>
 
+## 🌐 Let's Connect
 
+[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ppfsantiago@gmail.com)
 
+---
 
-## 🌐 Contact Me
-
-[![Gmail](https://img.shields.io/badge/Gmail-333333?style=for-the-badge&logo=gmail&logoColor=red)](mailto:ppfsantiago@gmail.com)
-
-
-<picture align="center">
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Santiago956/Santiago956/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Santiago956/Santiago956/output/github-contribution-grid-snake-dark.svg">
-  <img align="center" alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/Santiago956/Santiago956/output/github-contribution-grid-snake.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Santiago956/Santiago956/output/github-contribution-grid-snake.svg">
+  <img alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/Santiago956/Santiago956/output/github-contribution-grid-snake.svg">
 </picture>
